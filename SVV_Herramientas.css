@@ -1,0 +1,85 @@
+/* Estilos generales */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background-color: #fff;
+  color: #333;
+}
+
+/* Encabezado con logo */
+header {
+  background-color: #000;
+  color: #fff;
+  padding: 20px;
+}
+
+.logo-marca {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+}
+
+.logo-marca img {
+  height: 100px; /* Ajusta según tu logo */
+  width: auto;
+}
+
+.titulo-marca h1 {
+  margin: 0;
+  font-size: 2.2rem;
+  letter-spacing: 2px;
+}
+
+.titulo-marca p {
+  margin: 0;
+  font-size: 1rem;
+  color: #ccc;
+}
+
+/* Catálogo */
+.catalogo {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  padding: 40px;
+  background-color: #f5f5f5;
+}
+
+.producto {
+  background-color: #fff;
+  border: 2px solid #ccc;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+  transition: transform 0.3s;
+  text-align: center;
+}
+
+.producto:hover {
+  transform: scale(1.05);
+}
+
+/* Imágenes completas */
+.producto img {
+  width: 100%;
+  height: 250px;      /* altura uniforme */
+  object-fit: contain; /* muestra la imagen completa */
+  background-color: #000; /* fondo negro para contraste */
+}
+
+.producto h2 {
+  margin: 10px;
+  font-size: 1.2rem;
+  color: #000;
+  text-align: center;
+}
+
+/* Pie de página */
+footer {
+  background-color: #000;
+  color: #fff;
+  text-align: center;
+  padding: 15px;
+  margin-top: 30px;
+}
